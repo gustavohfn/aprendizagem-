@@ -5,7 +5,7 @@ import { inspectAttr } from 'kimi-plugin-inspect-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: './',
+  base: './aprendizagem/',
   plugins: [inspectAttr(), react()],
   resolve: {
     alias: {
